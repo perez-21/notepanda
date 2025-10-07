@@ -123,17 +123,19 @@ export default async function Page(props: {
                   {filterTopics(currentPage, query, visibility).map((topic) => {
                     return (
                       <div key={topic.id} className="group cursor-pointer">
-                        <div
-                          className="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl mb-3 transition-transform duration-300 group-hover:scale-105"
-                          style={{ backgroundImage: `url(${image})` }}
-                        ></div>
+                        <Link href={`/topics/${topic.id}`}>
+                          <div
+                            className="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl mb-3 transition-transform duration-300 group-hover:scale-105"
+                            style={{ backgroundImage: `url(${image})` }}
+                          ></div>
 
-                        <h3 className="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary">
-                          {topic.title}
-                        </h3>
-                        <span className="text-sm text-gray-500 dark:text-gray-400">
-                          {topic.description}
-                        </span>
+                          <h3 className="font-bold text-lg text-gray-900 dark:text-white group-hover:text-primary">
+                            {topic.title}
+                          </h3>
+                          <span className="text-sm text-gray-500 dark:text-gray-400">
+                            {topic.description}
+                          </span>
+                        </Link>
                       </div>
                     );
                   })}

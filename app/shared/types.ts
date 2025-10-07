@@ -7,9 +7,9 @@ export interface Topic {
   visibility: "Public" | "Private",
   saves: number,
   joins: number,
-  modules: Module[],
-  moderators: User[],
-  owner: User,
+  modules: string[],
+  moderators: string[],
+  owner: string,
 }
 
 export interface Module {
@@ -18,26 +18,26 @@ export interface Module {
   description: string,
   saves: number,
   status: "Published" | "Archived",
-  notes: Note[],
-  contributors: User[]
+  notes: string[],
+  contributors: string[]
 
 }
 
 export interface Note {
   id: string,
   title: string,
-  author: User,
+  author: string,
   body: string,
   status: "Published" | "Draft" | "Archived",
   saves: number,
-  contributors: User[],
-  comments: Comment[],
+  contributors: string[],
+  comments: string[],
 }
 
 export interface Comment {
   id: string,
-  note: Note,
-  author: User,
+  note: string,
+  author: string,
   body: string,
   likes: number,
 }
@@ -46,12 +46,12 @@ export interface User {
   id: string,
   name: string,
   email: string,
-  contributions: Int16Array,
-  topics: Topic[],
-  notes: Note[],
-  savedTopics: Topic[],
-  savedModules: Module[],
-  savedNotes: Note[]
+  contributions: number,
+  topics: string[],
+  notes: string[],
+  savedTopics: string[],
+  savedModules: string[],
+  savedNotes: string[]
 }
 
 

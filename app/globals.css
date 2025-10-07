@@ -1,8 +1,48 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
+} */
+
+/* 1. Define base colors using CSS variables in :root (light mode) */
+:root {
+  /* Colors */
+  --color-primary: #137fec;
+  --background-light: #f6f7f8;
+  --background-dark: #101922; /* This value is for dark mode, but we define it here for variable setup */
+  
+  /* Font Family */
+  --font-display: Manrope, sans-serif; 
+  
+  /* Border Radius */
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+/* 2. Overwrite colors for dark mode using the .dark class */
+.dark {
+  --color-primary: #137fec; /* Primary color stays the same */
+  --background-light: #101922; /* Background is dark in dark mode */
+}
+
+/* 3. Configure Tailwind Theme Extensions using the @theme directive */
+@theme {
+  /* Colors are exposed via the --color-* namespace */
+  --color-primary: var(--color-primary);
+  --color-background-light: var(--background-light); /* This will be your main background color */
+  --color-background-dark: var(--background-dark); /* You can still use this as a utility if needed, but the main background switch is done via the .dark selector */
+
+  /* Font Family is exposed via the --font-* namespace */
+  --font-display: var(--font-display);
+  
+  /* Border Radius is exposed via the --radius-* namespace */
+  --radius-DEFAULT: var(--radius-default);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
 }
 
 @theme inline {

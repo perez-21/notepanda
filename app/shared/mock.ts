@@ -182,6 +182,7 @@ export const notes = [
 export const modules = [
   {
     id: "module-1",
+    topic: "topic-1",
     title: "Module 1",
     description: "Intro to Science",
     saves: 2,
@@ -191,6 +192,7 @@ export const modules = [
   },
   {
     id: "module-2",
+    topic: "topic-1",
     title: "Module 2",
     description: "Advanced Science",
     saves: 3,
@@ -200,6 +202,7 @@ export const modules = [
   },
   {
     id: "module-3",
+    topic: "topic-1",
     title: "Module 3",
     description: "Science Lab",
     saves: 4,
@@ -209,6 +212,7 @@ export const modules = [
   },
   {
     id: "module-4",
+    topic: "topic-1",
     title: "Module 4",
     description: "Intro to Literature",
     saves: 1,
@@ -218,6 +222,7 @@ export const modules = [
   },
   {
     id: "module-5",
+    topic: "topic-1",
     title: "Module 5",
     description: "Poetry",
     saves: 2,
@@ -227,6 +232,7 @@ export const modules = [
   },
   {
     id: "module-6",
+    topic: "topic-1",
     title: "Module 6",
     description: "Novels",
     saves: 5,
@@ -236,6 +242,7 @@ export const modules = [
   },
   {
     id: "module-7",
+    topic: "topic-1",
     title: "Module 7",
     description: "Drama",
     saves: 0,
@@ -245,6 +252,7 @@ export const modules = [
   },
   {
     id: "module-8",
+    topic: "topic-1",
     title: "Module 8",
     description: "Modern Literature",
     saves: 6,
@@ -254,6 +262,7 @@ export const modules = [
   },
   {
     id: "module-9",
+    topic: "topic-1",
     title: "Module 9",
     description: "Comparative Lit",
     saves: 2,
@@ -263,6 +272,7 @@ export const modules = [
   },
   {
     id: "module-10",
+    topic: "topic-1",
     title: "Module 10",
     description: "History of Science",
     saves: 7,
@@ -272,6 +282,7 @@ export const modules = [
   },
   {
     id: "module-11",
+    topic: "topic-1",
     title: "Module 11",
     description: "Experiments",
     saves: 3,
@@ -281,6 +292,7 @@ export const modules = [
   },
   {
     id: "module-12",
+    topic: "topic-1",
     title: "Module 12",
     description: "Future Science",
     saves: 1,
